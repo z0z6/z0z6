@@ -10,7 +10,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 32 repozytoriów, 1402 commitów, ≈237 tys. linii kodu, 79 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 32 repozytoriów, 1409 commitów, ≈242 tys. linii kodu, 80 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, HTML/CSS, GDScript, Rust, Python, Dart, C++" src="assets/profile/langs-light.svg" width="100%"></picture>
 
@@ -41,7 +41,7 @@
 
 <br>
 
-<a href="https://github.com/z0z6/ready-yo-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-ready-yo--dark.svg"><img alt="ready-yo- — ready-yo!" src="assets/profile/card-ready-yo--light.svg" width="32%"></picture></a>
+<a href="https://github.com/z0z6/ready-yo-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-ready-yo--dark.svg"><img alt="Radiola — Odtwarzacz multimediów na Androida (8.0+) z silnikiem VLC, 17 skórkami, radiem internetowym w stylu polskiego…" src="assets/profile/card-ready-yo--light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/2FA2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-2FA2-dark.svg"><img alt="2FA — Autorska aplikacja do kodów weryfikacji dwuetapowej (jak Google Authenticator) na Windows, Linuksa i Androida." src="assets/profile/card-2FA2-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/szept"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-szept-dark.svg"><img alt="Szept — Szyfrowany komunikator P2P: bez kont, bez numeru telefonu, bez serwera." src="assets/profile/card-szept-light.svg" width="32%"></picture></a>
 
