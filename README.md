@@ -10,7 +10,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 36 repozytoriów, 1520 commitów, ≈292 tys. linii kodu, 82 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 36 repozytoriów, 1535 commitów, ≈300 tys. linii kodu, 83 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, Rust, HTML/CSS, C++, GDScript, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
 
@@ -41,7 +41,7 @@
 
 <br>
 
-<a href="https://github.com/z0z6/trashinfo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-trashinfo-dark.svg"><img alt="trashinfo — Nowy projekt — opis pojawi się wkrótce." src="assets/profile/card-trashinfo-light.svg" width="32%"></picture></a>
+<a href="https://github.com/z0z6/trashinfo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-trashinfo-dark.svg"><img alt="Segrego — Aplikacja na Androida (8.0+), która." src="assets/profile/card-trashinfo-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/bastion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-bastion-dark.svg"><img alt="Bastion — Portfel MainNet dla Algorand (ALGO, USDC, FOLKS, xALGO…), Stellar (XLM, USDC, VELO, SHX, AQUA…), XRP Ledger (XRP…" src="assets/profile/card-bastion-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/HUDini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-HUDini-dark.svg"><img alt="TerraHUD — Aplikacja na Androida, która identyfikuje to, co wskażesz celownikiem na horyzoncie: obiekty architektoniczne…" src="assets/profile/card-HUDini-light.svg" width="32%"></picture></a>
 
