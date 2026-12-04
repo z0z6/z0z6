@@ -10,7 +10,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 36 repozytoriów, 1535 commitów, ≈300 tys. linii kodu, 83 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 36 repozytoriów, 1539 commitów, ≈300 tys. linii kodu, 84 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, Rust, HTML/CSS, C++, GDScript, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
 
