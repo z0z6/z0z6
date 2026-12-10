@@ -10,11 +10,11 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 37 repozytoriów, 1583 commitów, ≈314 tys. linii kodu, 88 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 38 repozytoriów, 1587 commitów, ≈321 tys. linii kodu, 89 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, Rust, HTML/CSS, C++, GDScript, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-repos-dark.svg"><img alt="Wszystkie repozytoria (37) z liczbą commitów i datą ostatniej zmiany" src="assets/profile/stats-repos-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-repos-dark.svg"><img alt="Wszystkie repozytoria (38) z liczbą commitów i datą ostatniej zmiany" src="assets/profile/stats-repos-light.svg" width="100%"></picture>
 
 <br>
 
@@ -24,14 +24,15 @@
 
 <a href="https://github.com/z0z6/dokshelper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/feat-dokshelper-dark.svg"><img alt="Asystent IPET — Dokumentacja ucznia z orzeczeniem: od skanu orzeczenia do gotowego IPET i WOPFU w .docx." src="assets/profile/feat-dokshelper-light.svg" width="100%"></picture></a>
 
+<a href="https://github.com/z0z6/kszof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-kszof-dark.svg"><img alt="KSzOF-SOSW — Zespół ocenia funkcjonowanie ucznia w 9 obszarach aktywności i uczestniczenia ICF, wybiera gotowe opisy i kategorie…" src="assets/profile/card-kszof-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/wtzhelper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-wtzhelper-dark.svg"><img alt="WTZ Helper — Plany pracy pracowni i oceny uczestników WTZ, od cząstkowej po kompleksową ocenę IPR." src="assets/profile/card-wtzhelper-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/gwarek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-gwarek-dark.svg"><img alt="Gwarek — Komunikator AAC na tablety i komputery. Działa w pełni offline." src="assets/profile/card-gwarek-light.svg" width="32%"></picture></a>
-<a href="https://github.com/z0z6/dziennik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-dziennik-dark.svg"><img alt="Dziennik WTZ — Dziennik psychologa w stałym formacie, prowadzony razem z agentem AI." src="assets/profile/card-dziennik-light.svg" width="32%"></picture></a>
 
+<a href="https://github.com/z0z6/dziennik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-dziennik-dark.svg"><img alt="Dziennik WTZ — Dziennik psychologa w stałym formacie, prowadzony razem z agentem AI." src="assets/profile/card-dziennik-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/skryba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-skryba-dark.svg"><img alt="Skryba — Opinie psychologiczne pisane według jednego, stałego wzoru." src="assets/profile/card-skryba-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-monitor-dark.svg"><img alt="Monitor prawa — Codziennie wyławia nowe akty prawne, które dotyczą placówki." src="assets/profile/card-monitor-light.svg" width="32%"></picture></a>
-<a href="https://github.com/z0z6/lista"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-lista-dark.svg"><img alt="Listy obecności — Ujednolicone listy obecności pracowników generowane do .docx." src="assets/profile/card-lista-light.svg" width="32%"></picture></a>
 
+<a href="https://github.com/z0z6/lista"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-lista-dark.svg"><img alt="Listy obecności — Ujednolicone listy obecności pracowników generowane do .docx." src="assets/profile/card-lista-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/inglisz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-inglisz-dark.svg"><img alt="English Buddy — Rozmowy po angielsku z awatarem AI na wybranym poziomie." src="assets/profile/card-inglisz-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/inglisz2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-inglisz2-dark.svg"><img alt="Mnemo — Słówka, które zostają w głowie: nauka oparta na badaniach nad pamięcią, talie w ~25 językach." src="assets/profile/card-inglisz2-light.svg" width="32%"></picture></a>
 
