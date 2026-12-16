@@ -10,11 +10,11 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 41 repozytoriów, 1602 commitów, ≈366 tys. linii kodu, 92 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 37 repozytoriów, 1595 commitów, ≈337 tys. linii kodu, 91 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, HTML/CSS, Rust, C++, GDScript, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, Rust, HTML/CSS, C++, GDScript, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-repos-dark.svg"><img alt="Wszystkie repozytoria (41) z liczbą commitów i datą ostatniej zmiany" src="assets/profile/stats-repos-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-repos-dark.svg"><img alt="Wszystkie repozytoria (37) z liczbą commitów i datą ostatniej zmiany" src="assets/profile/stats-repos-light.svg" width="100%"></picture>
 
 <br>
 
@@ -22,13 +22,7 @@
 
 <br>
 
-<a href="https://github.com/z0z6/dokshelper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/feat-dokshelper-dark.svg"><img alt="Asystent IPET — Dokumentacja ucznia z orzeczeniem: od skanu orzeczenia do gotowego IPET i WOPFU w .docx." src="assets/profile/feat-dokshelper-light.svg" width="100%"></picture></a>
-
 <a href="https://github.com/z0z6/djin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-djin-dark.svg"><img alt="Djin — Pod kolumnami są skróty: Moi uczniowie, Oceny z kwestionariusza, Pusty kwestionariusz, Konto AI i Ustawienia Djina." src="assets/profile/card-djin-light.svg" width="32%"></picture></a>
-<a href="https://github.com/z0z6/kszof-pionB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-kszof-pionB-dark.svg"><img alt="KSzOF-B — Obszary: I. Porozumiewanie się · II. Edukacja środowiskowa · III. Edukacja społeczna · IV. Edukacja osobista i…" src="assets/profile/card-kszof-pionB-light.svg" width="32%"></picture></a>
-<a href="https://github.com/z0z6/kszof-wf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-kszof-wf-dark.svg"><img alt="KSzOF-WF — Nauczyciel WF obserwuje ucznia w kolejnych terminach (np." src="assets/profile/card-kszof-wf-light.svg" width="32%"></picture></a>
-
-<a href="https://github.com/z0z6/kszof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-kszof-dark.svg"><img alt="KSzOF-SOSW — Zespół ocenia funkcjonowanie ucznia w 9 obszarach aktywności i uczestniczenia ICF, wybiera gotowe opisy i kategorie…" src="assets/profile/card-kszof-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/wtzhelper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-wtzhelper-dark.svg"><img alt="WTZ Helper — Plany pracy pracowni i oceny uczestników WTZ, od cząstkowej po kompleksową ocenę IPR." src="assets/profile/card-wtzhelper-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/gwarek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-gwarek-dark.svg"><img alt="Gwarek — Komunikator AAC na tablety i komputery. Działa w pełni offline." src="assets/profile/card-gwarek-light.svg" width="32%"></picture></a>
 
