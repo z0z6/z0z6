@@ -10,7 +10,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 37 repozytoriów, 1599 commitów, ≈340 tys. linii kodu, 92 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 37 repozytoriów, 1598 commitów, ≈341 tys. linii kodu, 92 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, Rust, HTML/CSS, C++, GDScript, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
 
@@ -22,8 +22,8 @@
 
 <br>
 
+<a href="https://github.com/z0z6/sheherezada"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-sheherezada-dark.svg"><img alt="Sheherezada — Sheherezada to aplikacja desktopowa dla warsztatów terapii zajęciowej (WTZ)." src="assets/profile/card-sheherezada-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/djin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-djin-dark.svg"><img alt="Djin — Pod kolumnami są skróty: Moi uczniowie, Oceny z kwestionariusza, Pusty kwestionariusz, Konto AI i Ustawienia Djina." src="assets/profile/card-djin-light.svg" width="32%"></picture></a>
-<a href="https://github.com/z0z6/wtzhelper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-wtzhelper-dark.svg"><img alt="WTZ Helper — Plany pracy pracowni i oceny uczestników WTZ, od cząstkowej po kompleksową ocenę IPR." src="assets/profile/card-wtzhelper-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/gwarek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-gwarek-dark.svg"><img alt="Gwarek — Komunikator AAC na tablety i komputery. Działa w pełni offline." src="assets/profile/card-gwarek-light.svg" width="32%"></picture></a>
 
 <a href="https://github.com/z0z6/dziennik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-dziennik-dark.svg"><img alt="Dziennik WTZ — Dziennik psychologa w stałym formacie, prowadzony razem z agentem AI." src="assets/profile/card-dziennik-light.svg" width="32%"></picture></a>
