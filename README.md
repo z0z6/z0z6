@@ -10,7 +10,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 37 repozytoriów, 1607 commitów, ≈350 tys. linii kodu, 93 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 37 repozytoriów, 1612 commitów, ≈353 tys. linii kodu, 93 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, Rust, HTML/CSS, GDScript, C++, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
 
@@ -83,7 +83,7 @@
 
 <br>
 
-<a href="https://github.com/z0z6/GTA26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-GTA26-dark.svg"><img alt="Uciekaj przed windykatorem — Pościg z widokiem z góry po prawdziwym Makowie Mazowieckim, odtworzonym z OpenStreetMap." src="assets/profile/card-GTA26-light.svg" width="32%"></picture></a>
+<a href="https://github.com/z0z6/szara-strefa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-szara-strefa-dark.svg"><img alt="Szara Strefa — Gra akcji z widokiem z góry, w pełni oryginalna, osadzona w zmyślonym Mąkowie Mazowieckim, całym powiecie mąkowskim i…" src="assets/profile/card-szara-strefa-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/Teegarden-B"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-Teegarden-B-dark.svg"><img alt="Teegarden-B — Gra kosmiczna budowana krok po kroku, każdy etap działa osobno." src="assets/profile/card-Teegarden-B-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/8w1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-8w1-dark.svg"><img alt="Retro Arcade — Hub gier na telefon. Na start Marble Maze sterowany przechyłem." src="assets/profile/card-8w1-light.svg" width="32%"></picture></a>
 
