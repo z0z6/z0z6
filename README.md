@@ -10,9 +10,9 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 37 repozytoriów, 1598 commitów, ≈341 tys. linii kodu, 92 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 37 repozytoriów, 1607 commitów, ≈350 tys. linii kodu, 93 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, Rust, HTML/CSS, C++, GDScript, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, Rust, HTML/CSS, GDScript, C++, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-repos-dark.svg"><img alt="Wszystkie repozytoria (37) z liczbą commitów i datą ostatniej zmiany" src="assets/profile/stats-repos-light.svg" width="100%"></picture>
 
@@ -83,12 +83,11 @@
 
 <br>
 
-<a href="https://github.com/z0z6/GTA26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/feat-GTA26-dark.svg"><img alt="Uciekaj przed windykatorem — Pościg z widokiem z góry po prawdziwym Makowie Mazowieckim, odtworzonym z OpenStreetMap." src="assets/profile/feat-GTA26-light.svg" width="100%"></picture></a>
-
+<a href="https://github.com/z0z6/GTA26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-GTA26-dark.svg"><img alt="Uciekaj przed windykatorem — Pościg z widokiem z góry po prawdziwym Makowie Mazowieckim, odtworzonym z OpenStreetMap." src="assets/profile/card-GTA26-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/Teegarden-B"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-Teegarden-B-dark.svg"><img alt="Teegarden-B — Gra kosmiczna budowana krok po kroku, każdy etap działa osobno." src="assets/profile/card-Teegarden-B-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/8w1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-8w1-dark.svg"><img alt="Retro Arcade — Hub gier na telefon. Na start Marble Maze sterowany przechyłem." src="assets/profile/card-8w1-light.svg" width="32%"></picture></a>
-<a href="https://github.com/z0z6/TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-TRON-dark.svg"><img alt="Light Cycles — Świetlne motocykle w 2D i 3D: AI, multiplayer online, power-upy." src="assets/profile/card-TRON-light.svg" width="32%"></picture></a>
 
+<a href="https://github.com/z0z6/TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-TRON-dark.svg"><img alt="Light Cycles — Świetlne motocykle w 2D i 3D: AI, multiplayer online, power-upy." src="assets/profile/card-TRON-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/SuperMayoBros"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-SuperMayoBros-dark.svg"><img alt="Łąkowa Przygoda — Platformówka z jednym plikiem gry dla przeglądarki i Androida." src="assets/profile/card-SuperMayoBros-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/brawl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-brawl-dark.svg"><img alt="Arena Brawl — Arena offline: Ty kontra sześć botów w trybie Showdown." src="assets/profile/card-brawl-light.svg" width="32%"></picture></a>
 
