@@ -10,9 +10,9 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 38 repozytoriów, 1616 commitów, ≈355 tys. linii kodu, 94 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 38 repozytoriów, 1624 commitów, ≈364 tys. linii kodu, 94 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, Rust, HTML/CSS, GDScript, C++, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, HTML/CSS, Rust, GDScript, C++, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-repos-dark.svg"><img alt="Wszystkie repozytoria (38) z liczbą commitów i datą ostatniej zmiany" src="assets/profile/stats-repos-light.svg" width="100%"></picture>
 
@@ -45,7 +45,7 @@
 <a href="https://github.com/z0z6/trashinfo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-trashinfo-dark.svg"><img alt="Segrego — Aplikacja na Androida (8.0+), która." src="assets/profile/card-trashinfo-light.svg" width="32%"></picture></a>
 
 <a href="https://github.com/z0z6/bastion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-bastion-dark.svg"><img alt="Bastion — Portfel MainNet dla Algorand (ALGO, USDC, FOLKS, xALGO…), Stellar (XLM, USDC, VELO, SHX, AQUA…), XRP Ledger (XRP…" src="assets/profile/card-bastion-light.svg" width="32%"></picture></a>
-<a href="https://github.com/z0z6/HUDini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-HUDini-dark.svg"><img alt="TerraHUD — Aplikacja na Androida, która identyfikuje to, co wskażesz celownikiem na horyzoncie: obiekty architektoniczne…" src="assets/profile/card-HUDini-light.svg" width="32%"></picture></a>
+<a href="https://github.com/z0z6/HUDini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-HUDini-dark.svg"><img alt="TerraHUD — Aplikacja identyfikuje to, co wskażesz celownikiem." src="assets/profile/card-HUDini-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/nutka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-nutka-dark.svg"><img alt="Nutka 🎵 — Aplikacja na Androida (8.0+) do pobierania muzyki z YouTube do osobnego folderu na telefonie." src="assets/profile/card-nutka-light.svg" width="32%"></picture></a>
 
 <a href="https://github.com/z0z6/ready-yo-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-ready-yo--dark.svg"><img alt="Radiola — Odtwarzacz multimediów na Androida (8.0+) z silnikiem VLC, 17 skórkami, radiem internetowym w stylu polskiego…" src="assets/profile/card-ready-yo--light.svg" width="32%"></picture></a>
