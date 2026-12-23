@@ -16,6 +16,9 @@ Zmienne środowiskowe:
 Kategoria nowego repo: temat (topic) na GitHubie — szkola / lokalne / design / gry
 (także z prefiksem z0z6-). Temat z0z6-ukryj chowa repo z okładki.
 Bez tematu kategoria jest zgadywana z README i plików projektu.
+
+Ikona w kafelku jest wyszukiwana w plikach repo (patrz icons.py). Żeby ją podmienić,
+wrzuć _generator/icons/<repo>.svg albo .png.
 """
 import base64, io, json, math, os, re, subprocess, collections, html, glob, shutil, urllib.request
 from datetime import datetime, timezone, timedelta, date
@@ -23,6 +26,7 @@ from zoneinfo import ZoneInfo
 from fontTools.ttLib import TTFont
 from fontTools import subset as ftsubset
 from PIL import Image, ImageDraw, ImageFont
+import icons
 
 USER = os.environ.get('Z_USER', 'z0z6')
 SRC = os.environ.get('Z_SRC', '/home/claude/srcrepos')          # sklonowane repozytoria
@@ -769,18 +773,39 @@ def new_badge(s, xr, y):
     s.add(f'<rect x="{xr-52}" y="{y-14}" width="52" height="22" rx="11" fill="{s.c("orange")}"/>')
     s.text(xr - 26, y + 1.5, 'NOWE', 'MM', 11, 'bg', anchor='middle', ls=1)
 
+ICONS = {}
+def app_icon(s, x, y, size, repo, name):
+    """Ikona aplikacji w zaokrąglonym kafelku; gdy repo jej nie ma — pierwsza litera nazwy."""
+    if repo not in ICONS: ICONS[repo] = icons.load(os.path.join(SRC, repo), repo)
+    rx = size * 0.23
+    s.add(f'<defs><clipPath id="ic"><rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{rx:.1f}"/></clipPath></defs>')
+    if ICONS[repo]:
+        uri, full = ICONS[repo]
+        pad = 0 if full else size * 0.14        # sam znak dostaje tło i margines
+        if not full: s.add(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{rx:.1f}" fill="{s.c("bg")}"/>')
+        s.add(f'<image x="{x+pad:g}" y="{y+pad:g}" width="{size-2*pad:g}" height="{size-2*pad:g}" clip-path="url(#ic)" href="{uri}"/>')
+    else:
+        ch = next((c for c in name if c.isalnum()), repo[0]).upper()
+        s.add(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{rx:.1f}" fill="{s.c("band")}"/>')
+        s.text(x + size / 2, y + size * 0.71, ch, 'BB', round(size * 0.6), 'bandink', anchor='middle')
+    s.add(f'<rect x="{x+.5}" y="{y+.5}" width="{size-1}" height="{size-1}" rx="{rx-.5:.1f}" fill="none" stroke="{s.c("ink")}" stroke-opacity=".14"/>')
+
 def card(repo, theme):
     key, name, desc, plat, stack = ITEMS[repo]
     W, H = 400, 270
     s = SVG(W, H, theme, f'{name} — {desc}')
     s.add(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="24" fill="{s.c("surface")}" stroke="{s.c("line")}"/>')
     s.add(f'<circle cx="34" cy="40" r="5" fill="{s.c(PCOL[key])}"/>')
-    s.text(48, 45, fit(plat.upper(), 'M', 12, W - 160 if is_new(repo) else W - 100), 'M', 12, 'dim', ls=1.2)
+    s.text(48, 45, fit(plat.upper(), 'M', 12, W - 198 if is_new(repo) else W - 142), 'M', 12, 'dim', ls=1.2)
     arrow(s, W - 42, 33, 'dim')
     if is_new(repo): new_badge(s, W - 56, 39)
     size = 34
-    while width(name, 'BB', size, -0.5) > W - 60 and size > 22: size -= 1
-    s.text(27, 102, fit(name, 'BB', size, W - 56), 'BB', size, 'ink', ls=-0.5)
+    isz = 60
+    nw = W - 28 - isz - 14 - 27                  # nazwa kończy się przed ikoną
+    while width(name, 'BB', size, -0.5) > nw and size > 22: size -= 1
+    if width(name, 'BB', size, -0.5) > nw: name = fit(name, 'BB', size, nw)
+    s.text(27, 102, name, 'BB', size, 'ink', ls=-0.5)
+    app_icon(s, W - 28 - isz, 56, isz, repo, name)
     ds = 20
     lines = wrap(desc, 'B', ds, W - 58)
     if len(lines) > 3:
