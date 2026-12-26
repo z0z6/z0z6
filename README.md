@@ -10,7 +10,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 39 repozytoriów, 1648 commitów, ≈373 tys. linii kodu, 96 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg"><img alt="Statystyki: 39 repozytoriów, 1655 commitów, ≈376 tys. linii kodu, 97 aktywnych dni" src="assets/profile/stats-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/langs-dark.svg"><img alt="Języki: JavaScript, Kotlin, HTML/CSS, Rust, GDScript, C++, Python, Dart, Go" src="assets/profile/langs-light.svg" width="100%"></picture>
 
@@ -40,30 +40,28 @@
 
 <br>
 
-<a href="https://github.com/z0z6/retrofutball"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-retrofutball-dark.svg"><img alt="retrofutball — Nowy projekt — opis pojawi się wkrótce." src="assets/profile/card-retrofutball-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/glebia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-glebia-dark.svg"><img alt="Głębia — Zamienia zwykłe zdjęcie w zdjęcie 3D, które rusza się za myszką (na telefonie: za palcem albo przechyleniem)." src="assets/profile/card-glebia-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/rodowod"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-rodowod-dark.svg"><img alt="Rodowód — Aplikacja do poszukiwania przodków w polskich bazach genealogicznych – Windows, Linux i Android." src="assets/profile/card-rodowod-light.svg" width="32%"></picture></a>
-
 <a href="https://github.com/z0z6/trashinfo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-trashinfo-dark.svg"><img alt="Segrego — Aplikacja na Androida (8.0+), która." src="assets/profile/card-trashinfo-light.svg" width="32%"></picture></a>
+
 <a href="https://github.com/z0z6/bastion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-bastion-dark.svg"><img alt="Bastion — Portfel MainNet dla Algorand (ALGO, USDC, FOLKS, xALGO…), Stellar (XLM, USDC, VELO, SHX, AQUA…), XRP Ledger (XRP…" src="assets/profile/card-bastion-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/HUDini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-HUDini-dark.svg"><img alt="TerraHUD — Aplikacja identyfikuje to, co wskażesz celownikiem." src="assets/profile/card-HUDini-light.svg" width="32%"></picture></a>
-
 <a href="https://github.com/z0z6/nutka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-nutka-dark.svg"><img alt="Nutka 🎵 — Aplikacja na Androida (8.0+) do pobierania muzyki z YouTube do osobnego folderu na telefonie." src="assets/profile/card-nutka-light.svg" width="32%"></picture></a>
+
 <a href="https://github.com/z0z6/ready-yo-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-ready-yo--dark.svg"><img alt="Radiola — Odtwarzacz multimediów na Androida (8.0+) z silnikiem VLC, 17 skórkami, radiem internetowym w stylu polskiego…" src="assets/profile/card-ready-yo--light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/2FA2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-2FA2-dark.svg"><img alt="2FA — Autorska aplikacja do kodów weryfikacji dwuetapowej (jak Google Authenticator) na Windows, Linuksa i Androida." src="assets/profile/card-2FA2-light.svg" width="32%"></picture></a>
-
 <a href="https://github.com/z0z6/szept"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-szept-dark.svg"><img alt="Szept — Szyfrowany komunikator P2P: bez kont, bez numeru telefonu, bez serwera." src="assets/profile/card-szept-light.svg" width="32%"></picture></a>
+
 <a href="https://github.com/z0z6/QR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-QR-dark.svg"><img alt="QR — Generator kodów QR i przesyłanie plików ruchomym kodem: bez internetu i parowania." src="assets/profile/card-QR-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/tax"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-tax-dark.svg"><img alt="Asystent PIT — Z pasków wypłat liczy podatek za rok i przewiduje dopłatę lub zwrot." src="assets/profile/card-tax-light.svg" width="32%"></picture></a>
-
 <a href="https://github.com/z0z6/watcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-watcher-dark.svg"><img alt="WatchPL — Monitor zdarzeń w płn.-wsch. Polsce z oceną wiarygodności doniesień." src="assets/profile/card-watcher-light.svg" width="32%"></picture></a>
+
 <a href="https://github.com/z0z6/Tracko"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-Tracko-dark.svg"><img alt="Tracko — Tracker aktywności z GPS: ranking, wyścig duchów i planer tras." src="assets/profile/card-Tracko-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/cryptoscaner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-cryptoscaner-dark.svg"><img alt="CryptoScaner — Notowania kryptowalut na żywo, alerty i wykresy z jednego kodu." src="assets/profile/card-cryptoscaner-light.svg" width="32%"></picture></a>
-
 <a href="https://github.com/z0z6/cinemaker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-cinemaker-dark.svg"><img alt="Kadr Studio — Edytor wideo z osią czasu, wieloma torami i eksportem przez FFmpeg." src="assets/profile/card-cinemaker-light.svg" width="32%"></picture></a>
+
 <a href="https://github.com/z0z6/melodico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-melodico-dark.svg"><img alt="Sampler — Sampler, looper i mini-deck w estetyce konsolety DJ." src="assets/profile/card-melodico-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/steps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-steps-dark.svg"><img alt="Dot Steps — Licznik kroków w stylu matrycy kropek, z trybem E-ink." src="assets/profile/card-steps-light.svg" width="32%"></picture></a>
-
 <a href="https://github.com/z0z6/vr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-vr-dark.svg"><img alt="VR Player — Odtwarzacz wideo 360° do gogli typu Cardboard." src="assets/profile/card-vr-light.svg" width="32%"></picture></a>
 
 <br>
@@ -86,12 +84,14 @@
 
 <br>
 
+<a href="https://github.com/z0z6/Ekstraklapa26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-Ekstraklapa26-dark.svg"><img alt="Ekstraklapa26 — Manager piłkarski w przeglądarce. Polska piramida ligowa od Ekstraligi do IV ligi (402 fikcyjne kluby), Puchar…" src="assets/profile/card-Ekstraklapa26-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/szara-strefa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-szara-strefa-dark.svg"><img alt="Szara Strefa — Gra akcji z widokiem z góry, w pełni oryginalna, osadzona w zmyślonym Mąkowie Mazowieckim, całym powiecie mąkowskim i…" src="assets/profile/card-szara-strefa-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/Teegarden-B"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-Teegarden-B-dark.svg"><img alt="Teegarden-B — Gra kosmiczna budowana krok po kroku, każdy etap działa osobno." src="assets/profile/card-Teegarden-B-light.svg" width="32%"></picture></a>
-<a href="https://github.com/z0z6/8w1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-8w1-dark.svg"><img alt="Retro Arcade — Hub gier na telefon. Na start Marble Maze sterowany przechyłem." src="assets/profile/card-8w1-light.svg" width="32%"></picture></a>
 
+<a href="https://github.com/z0z6/8w1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-8w1-dark.svg"><img alt="Retro Arcade — Hub gier na telefon. Na start Marble Maze sterowany przechyłem." src="assets/profile/card-8w1-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-TRON-dark.svg"><img alt="Light Cycles — Świetlne motocykle w 2D i 3D: AI, multiplayer online, power-upy." src="assets/profile/card-TRON-light.svg" width="32%"></picture></a>
 <a href="https://github.com/z0z6/SuperMayoBros"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-SuperMayoBros-dark.svg"><img alt="Łąkowa Przygoda — Platformówka z jednym plikiem gry dla przeglądarki i Androida." src="assets/profile/card-SuperMayoBros-light.svg" width="32%"></picture></a>
+
 <a href="https://github.com/z0z6/brawl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-brawl-dark.svg"><img alt="Arena Brawl — Arena offline: Ty kontra sześć botów w trybie Showdown." src="assets/profile/card-brawl-light.svg" width="32%"></picture></a>
 
 <br>
